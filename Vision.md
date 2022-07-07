@@ -93,7 +93,7 @@ adoption and growth of GitOps.
 [gitops]: https://opengitops.dev/
 
 ### Integration Testing Redesign
-**Status: ⚪ Not Started**
+**Status: 🟢 In Progress**
 
 The ACK integration testing framework was designed at a time where there were
 significantly fewer controllers, and those that did exist were far simpler. As
